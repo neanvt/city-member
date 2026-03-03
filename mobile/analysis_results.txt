@@ -1,0 +1,1 @@
+[info] Use a 'SizedBox' to add whitespace to a layout (/Users/neeleshtentiwala/Desktop/Projects/City-Member/mobile/lib/business_detail_page.dart:551:12)
